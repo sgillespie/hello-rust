@@ -6,4 +6,5 @@ members = [
   "chapters/ch3",
   "chapters/ch4",
   "chapters/ch5",
+  "chapters/ch6",
 ]

@@ -20,7 +20,10 @@ impl Rectangle {
     }
 
     fn square(size: u32) -> Self {
-        Rectangle { width: size, height: size }
+        Rectangle {
+            width: size,
+            height: size,
+        }
     }
 }
 
@@ -38,9 +41,7 @@ fn main() {
     );
 
     if rect1.width() {
-        println!(
-            "rect1 has non-zero width: {}", rect1.width
-        );
+        println!("rect1 has non-zero width: {}", rect1.width);
     }
 
     let rect2 = Rectangle {

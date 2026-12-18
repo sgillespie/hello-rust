@@ -33,7 +33,7 @@ fn scan(input: &str) -> Vec<Token> {
                 stream = new_stream;
                 // Skip the rest of the loop logic
                 continue;
-            },
+            }
             // The other tokens are only one character
             b'(' => out.push(Token::LParen()),
             b')' => out.push(Token::RParen()),
@@ -42,11 +42,10 @@ fn scan(input: &str) -> Vec<Token> {
             b'+' => out.push(Token::Add()),
             b'-' => out.push(Token::Sub()),
             // Any unexpected character indicates a parse error, ignored for now
-            _ => ()
+            _ => (),
         }
 
         stream = &stream[1..];
-
     }
 
     out
@@ -62,9 +61,7 @@ fn int(input: &[u8]) -> (Option<i32>, &[u8]) {
     for (idx, next) in input.iter().enumerate() {
         match next {
             b'0'..=b'9' => last_idx = idx + 1,
-            _ => {
-                break
-            }
+            _ => break,
         }
     }
 
@@ -84,4 +81,3 @@ fn main() {
     let s1 = scan("1 + (50 / 10) * -5");
     println!("{:?}", s1);
 }
-

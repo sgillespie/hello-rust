@@ -18,8 +18,8 @@ fn main() {
     println!("Hello, user1 ({:?})", user1);
 
     let mut user2 = build_user(
-        String::from("sgillespie"), 
-        String::from("sean@mistersg.net")
+        String::from("sgillespie"),
+        String::from("sean@mistersg.net"),
     );
     user2.email = String::from("sgillespie00");
 

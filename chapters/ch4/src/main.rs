@@ -61,6 +61,6 @@ fn update(str: &mut String) {
 // Can't do this!
 // fn dangle() -> &String {
 //     let s = String::from("hello");
-// 
+//
 //     &s
 // }

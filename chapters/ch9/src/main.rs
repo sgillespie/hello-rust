@@ -60,7 +60,7 @@ fn read_username_from_file() -> Result<String, io::Error> {
 
     match username_file.read_to_string(&mut username) {
         Ok(_) => Ok(username),
-        Err(e) => Err(e)
+        Err(e) => Err(e),
     };
 
     // Using `?`

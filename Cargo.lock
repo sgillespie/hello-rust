@@ -70,6 +70,10 @@ name = "ch10"
 version = "0.1.0"
 
 [[package]]
+name = "ch11"
+version = "0.1.0"
+
+[[package]]
 name = "ch2"
 version = "0.1.0"
 dependencies = [

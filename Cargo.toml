@@ -3,6 +3,7 @@ resolver = "3"
 members = [
   "chapters/ch1",
   "chapters/ch10",
+  "chapters/ch11",
   "chapters/ch2",
   "chapters/ch3",
   "chapters/ch4",
